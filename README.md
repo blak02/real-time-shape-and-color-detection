@@ -163,4 +163,4 @@ It explains the webcam capture, HSV trackbars, masking, erosion, contour detecti
 ## Author
 
 **Kemal Berkay Lak**  
-Electronics and Computer Engineering
+Wrocław University of Science and Technology, Electronics and Computer Engineering
